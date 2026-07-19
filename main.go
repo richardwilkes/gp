@@ -36,7 +36,7 @@ type msgInfo struct {
 }
 
 func main() {
-	xos.AppVersion = "1.2.1"
+	xos.AppVersion = "1.2.2"
 	xos.CopyrightStartYear = "2022"
 	xos.CopyrightHolder = "Richard A. Wilkes"
 	xos.AppIdentifier = "com.trollworks.gp"
